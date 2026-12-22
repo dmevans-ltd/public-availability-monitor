@@ -1,4 +1,4 @@
-# DMEvans public availability monitor
+# 🌐 DMEvans public availability monitor
 
 [![Public availability workflow](https://github.com/dmevans-ltd/public-availability-monitor/actions/workflows/availability.yml/badge.svg)](https://github.com/dmevans-ltd/public-availability-monitor/actions/workflows/availability.yml)
 
